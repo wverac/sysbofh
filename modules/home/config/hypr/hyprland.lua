@@ -35,6 +35,14 @@ hl.monitor({
 	scale = "1.75",
 })
 
+-- Dell 27" 4K, any port
+hl.monitor({
+	output = "desc:Dell Inc. DELL S2725QS F1PC364",
+	mode = "3840x2160@60",
+	position = "auto-right",
+	scale = "1.5",
+})
+
 -- See https://wiki.hyprland.org/Configuring/Keywords/ for more
 
 -- Execute your favorite apps at launch
