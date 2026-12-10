@@ -12,6 +12,7 @@
     ./n1x/gpu.nix
     ./n1x/audio.nix
     ./n1x/power.nix
+    ./n1x/input.nix
     ../../modules/nixos/poweroptions.nix
     ../../modules/nixos/sddm.nix
     ../../modules/nixos/fonts.nix
@@ -191,6 +192,7 @@
     jq
     nvme-cli
     efibootmgr
+    borgbackup
     (import ./slack.nix {inherit pkgs;})
   ];
 

@@ -41,12 +41,13 @@ in {
         resize_pane_down = "prefix+shift+down";
         resize_pane_up = "prefix+shift+up";
         resize_pane_right = "prefix+shift+right";
-        # Unbind the default immediate close, the popup below takes prefix+x.
-        close_pane = "";
+        # The native close stays available on prefix+d for remote machines.
+        close_pane = "prefix+d";
         command = [
           {
             key = "prefix+x";
             type = "popup";
+            description = "close pane (confirm)";
             command = "${confirmClosePane}";
             width = 40;
             height = 5;
