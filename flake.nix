@@ -61,7 +61,7 @@
       hydra = nixpkgs.lib.nixosSystem {
         specialArgs = {inherit inputs outputs;};
         modules = [
-          {nixpkgs.overlays = [self.overlays.sops-go-builder];}
+          # {nixpkgs.overlays = [self.overlays.sops-go-builder];}
           inputs.sops-nix.nixosModules.sops
           ./hosts/hydra/configuration.nix
         ];

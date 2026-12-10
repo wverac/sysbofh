@@ -4,6 +4,7 @@
   services.xserver.enable = true;
   services.displayManager.sddm = {
     enable = true;
+    wayland.compositor = "kwin";
     theme = "where_is_my_sddm_theme";
     settings.Users.RememberLastSession = false;
     extraPackages = with pkgs; [
