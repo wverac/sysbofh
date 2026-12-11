@@ -134,8 +134,9 @@ window#waybar.hidden {
     color: #2a5c45;
 }
 
-#cpu,
-#memory {
+#custom-cpu,
+#custom-memory,
+#custom-gpu {
     margin-right: 8px;
     padding-left: 16px;
     padding-right: 16px;
@@ -147,13 +148,15 @@ window#waybar.hidden {
     font-size: 14px;
 }
 
-#cpu.warning,
-#memory.warning {
+#custom-cpu.warning,
+#custom-memory.warning,
+#custom-gpu.warning {
     color: #ffbe61;
 }
 
-#cpu.critical,
-#memory.critical {
+#custom-cpu.critical,
+#custom-memory.critical,
+#custom-gpu.critical {
     color: #fb4934;
 }
 
