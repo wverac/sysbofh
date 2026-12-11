@@ -3,7 +3,7 @@
 
         "modules-left": ["hyprland/workspaces"],
         "modules-center": ["clock"],
-        "modules-right": ["custom/weather", "pulseaudio", "battery", "custom/paste", "cpu", "memory",
+        "modules-right": ["custom/weather", "pulseaudio", "battery", "custom/paste", "custom/cpu", "custom/memory", "custom/gpu",
             "idle_inhibitor", "custom/exit",
             // "custom/mullvad",
             "tray"],
@@ -85,20 +85,31 @@
             "min-length": 13,
         },
 
-        "cpu": {
+        "custom/cpu": {
+            "exec": "~/.config/waybar/scripts/usage.sh cpu",
             "interval": 2,
+            "return-type": "json",
             "format": "󰻠 {icon}",
             "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"],
-            "states": {"warning": 70, "critical": 90},
-            "tooltip-format": "CPU {usage}%   load {load}"
+            "tooltip": true
         },
 
-        "memory": {
+        "custom/memory": {
+            "exec": "~/.config/waybar/scripts/usage.sh memory",
             "interval": 5,
+            "return-type": "json",
             "format": "󰘚 {icon}",
             "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"],
-            "states": {"warning": 75, "critical": 90},
-            "tooltip-format": "RAM {used:0.1f}/{total:0.1f} GiB   {percentage}%"
+            "tooltip": true
+        },
+
+        "custom/gpu": {
+            "exec": "~/.config/waybar/scripts/gpu.sh",
+            "interval": 2,
+            "return-type": "json",
+            "format": "󰢮 {icon}",
+            "format-icons": ["▁", "▂", "▃", "▄", "▅", "▆", "▇", "█"],
+            "tooltip": true
         },
 
 
