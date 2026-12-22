@@ -1,0 +1,8 @@
+keys:
+  - &hydra age1p7qzmnczc48new5wwd35skqdqha6ftegphe7leqdzg6n3vnlla3qrvdlls
+
+creation_rules:
+  - path_regex: hosts/hydra/secrets.yaml$
+    key_groups:
+      - age:
+          - *hydra
